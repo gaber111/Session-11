@@ -6,6 +6,10 @@ Session 11: continue the hospital page with a contact section and a footer, usin
 
 The hospital page extended with a contact area and a full footer. This session is about positioning: relative/absolute placement for badges and overlays, sticky and fixed behaviour where it helps, and overflow control so images and long text stay inside their boxes.
 
+## Screenshot
+
+![Session 11 page](screenshot.jpg)
+
 ## Tech used
 
 HTML5, CSS3 (Flexbox, position, overflow), local image assets.
