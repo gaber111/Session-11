@@ -1,0 +1,271 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: monospace;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* start navbar home section */
+.nav-home {
+    background-color: #222;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 40px;
+}
+
+.nav-home a {
+    color: #fff;
+    font-size: 17px;
+    letter-spacing: 1px;
+}
+
+.nav-home .logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.nav-home div a {
+    margin-left: 29px;
+    font-family: "Times New Roman", serif;
+    transition: color 0.3s;
+}
+
+.nav-home div a:hover {
+    color: #2fa384;
+}
+/* end navbar home section */
+
+
+/* start header home section */
+.header-home {
+    height: 600px;
+    background-image: url(../img/back.jpg);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 20px;
+}
+
+.header-home h2 {
+    color: #fff;
+    font-size: 33px;
+    letter-spacing: 2px;
+    margin-bottom: 13px;
+}
+
+.header-home p {
+    color: #fff;
+    font-family: "Times New Roman", serif;
+    font-weight: bold;
+    font-size: 20px;
+    letter-spacing: 1px;
+    margin-bottom: 40px;
+}
+
+.header-home a {
+    display: inline-block;
+    color: #fff;
+    font-size: 19px;
+    padding: 11px 28px;
+    letter-spacing: 2px;
+    border-radius: 4px;
+    margin-right: 10px;
+    transition: opacity 0.3s;
+}
+
+.header-home a:hover {
+    opacity: 0.8;
+}
+
+.header-home a:first-child {
+    background-color: #7a0a4a;
+}
+
+.header-home a:last-child {
+    background-color: #2fa384;
+}
+/* end header home section */
+
+
+/* start children home section */
+.children-home {
+    width: 80%;
+    margin: auto;
+    padding: 60px 0;
+}
+
+.children-home h2 {
+    text-align: center;
+    font-size: 26px;
+    letter-spacing: 1px;
+    margin-bottom: 18px;
+}
+
+.children-home hr {
+    width: 240px;
+    margin: auto;
+    margin-bottom: 75px;
+    background-color: #a3123a;
+    height: 4px;
+    border: none;
+}
+
+.children-content {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.children-content img {
+    width: 35%;
+    height: 350px;
+    margin-bottom: 70px;
+    object-fit: cover;
+}
+
+.children-content p {
+    width: 40%;
+    text-align: center;
+    font-weight: bold;
+    line-height: 1.5;
+    margin-bottom: 70px;
+}
+/* end children home section */
+
+
+/* start article home section */
+.article-home {
+    width: 80%;
+    margin: auto;
+    padding-bottom: 70px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.article-home .card {
+    width: 48%;
+    border: 1px solid #ddd;
+    padding: 35px;
+    margin-bottom: 30px;
+    text-align: center;
+    transition: box-shadow 0.3s;
+}
+
+.article-home .card:hover {
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18);
+}
+
+.article-home .card img {
+    width: 100%;
+    height: 330px;
+    object-fit: cover;
+    margin-bottom: 20px;
+}
+
+.article-home .card p {
+    font-weight: bold;
+    line-height: 1.5;
+}
+/* end article home section */
+
+
+/*
+=====================================================
+Start Contact us home section and Footer home section
+=====================================================
+*/
+.contact-home,
+.footer-home {
+    height: 480px;
+    background-image: url(../img/contact-us.gif);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.contact-home h2,
+.footer-home h2 {
+    color: #fff;
+    font-size: 32px;
+    letter-spacing: 2px;
+    margin-bottom: 24px;
+}
+
+.contact-home form,
+.footer-home form {
+    width: 80%;
+}
+
+.contact-home input,
+.contact-home textarea,
+.footer-home input {
+    display: block;
+    width: 100%;
+    margin-bottom: 22px;
+    padding: 12px 20px;
+    border: none;
+    font-size: 18px;
+    border-radius: 4px;
+}
+
+.contact-home button,
+.footer-home button {
+    display: block;
+    margin: auto;
+    padding: 10px 25px;
+    background-color: #212121;
+    color: #fff;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.contact-home button:hover,
+.footer-home button:hover {
+    background-color: #7a0a4a;
+}
+
+/* only the footer is different: smaller height + another background */
+.footer-home {
+    height: 350px;
+    background-image: url(../img/html-color-codes-color-tutorials-hero-00e10b1f.jpg);
+}
+/* End Contact us home section and Footer home section */
+
+
+/* mobile screens */
+@media (max-width: 700px) {
+    .nav-home {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .children-content img,
+    .children-content p,
+    .article-home .card,
+    .contact-home form,
+    .footer-home form {
+        width: 100%;
+    }
+
+    .contact-home,
+    .footer-home {
+        height: auto;
+        padding: 50px 20px;
+    }
+}
