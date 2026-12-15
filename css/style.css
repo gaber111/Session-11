@@ -269,3 +269,31 @@ Start Contact us home section and Footer home section
         padding: 50px 20px;
     }
 }
+
+/* =========================================================
+   Responsive fixes - added after the session was handed in.
+   Desktop rules above are untouched; this only tidies the
+   navbar on phone widths, where the links wrapped into
+   three cramped lines.
+   ========================================================= */
+@media (max-width: 480px) {
+    .nav-home {
+        padding: 16px 14px;
+    }
+
+    .nav-home a {
+        font-size: 13px;
+    }
+
+    .nav-home div {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 6px 12px;
+        margin-top: 6px;
+    }
+
+    .nav-home div a {
+        margin-left: 0;
+    }
+}
