@@ -297,3 +297,18 @@ Start Contact us home section and Footer home section
         margin-left: 0;
     }
 }
+
+/* =========================================================
+   Fix - added after the session was handed in.
+   The hero heading and the line under it were touching, so the
+   subtitle read as a strikethrough across the heading. A little
+   more space plus a soft shadow separates them over the photo.
+   ========================================================= */
+.header-home h2 {
+    margin-bottom: 22px;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.45);
+}
+
+.header-home p {
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.45);
+}
