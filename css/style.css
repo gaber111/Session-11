@@ -303,9 +303,10 @@ Start Contact us home section and Footer home section
    The hero heading and the line under it were touching, so the
    subtitle read as a strikethrough across the heading. A little
    more space plus a soft shadow separates them over the photo.
+   Gap set to 32px at every width.
    ========================================================= */
 .header-home h2 {
-    margin-bottom: 22px;
+    margin-bottom: 32px;
     text-shadow: 0 2px 8px rgba(0, 0, 0, 0.45);
 }
 
